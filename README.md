@@ -34,4 +34,4 @@ Spacing and corner radius are `LAYOUT_SPACING`, `LAYOUT_MARGIN` and `RADIUS` in 
 
 ## License
 
-GPL-3.0, same as Layan. Upstream sources are in `base/` (commit `a0b6a49`), with its license and authors.
+[GPL-3.0](LICENSE), same as Layan. Modified from Layan, December 2026. Upstream sources are in `base/` (commit `a0b6a49`), with its license and authors.
